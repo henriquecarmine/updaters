@@ -1,51 +1,87 @@
-<div align="center">
+# Turbophone — como instalar
 
-# 📞 Turbophone
+O Turbophone ainda não está na Play Store. Instalar leva **uns 3 minutos** e é seguro — mas o Android
+faz algumas perguntas pelo caminho, porque ele desconfia de tudo que não vem da loja. É normal.
 
-### *Sinal vivo entre pessoas.* 🌸
-
-[![Baixar a última versão](https://img.shields.io/github/v/release/henriquecarmine/updaters?label=%E2%AC%87%EF%B8%8F%20baixar&style=for-the-badge&color=2F5BFF)](https://github.com/henriquecarmine/updaters/releases/latest)
-
-*O telefone do jeito que deveria ser: **livre, privado e em volta das pessoas.***
-
-</div>
+Este guia é para quem nunca fez isso. Vá com calma, na ordem.
 
 ---
 
-## 🎀 O que é
+## Passo 1 — Baixar o aplicativo
 
-O **Turbophone** vira o **seu telefone** — só que melhor. Ligações, mensagens e recados num lugar
-só, organizados em volta das **pessoas que importam**. Sem letrinha miúda, sem te espionar.
+👉 **[Clique aqui para baixar a versão mais nova](https://github.com/henriquecarmine/updaters/releases/latest)**
 
-Nasceu de uma ideia simples e meio ousada: **religar as pessoas**. Reaproximar amigos, família e
-contatos — o oposto do que o celular virou.
+Na página que abrir, role até o fim e toque no arquivo que termina em **`.apk`**
+(algo como `Turbophone-1.78.0.apk`).
 
-## 🌸 Por que é o melhor
-
-- 📞 **Fala de graça** entre usuários — voz (e vídeo, chegando) pela **internet** (wi-fi ou 4G). Sem gastar minutos.
-- 🛡️ **Anti-spam de verdade** — telemarketing e cobrança chata? Marcado 🔴 e **bloqueado num toque**. Nunca mais te enche.
-- 🔒 **Privado por natureza** — seus dados são SEUS. **A gente NÃO vende teus dados.** Pra checar spam, o número nem sai do teu celular.
-- 📱 **Vira teu discador E tuas mensagens** — telefone, SMS e chat, tudo unificado, tudo em volta de gente.
-- 🔔 **Se atualiza sozinho** — saiu versão nova, o app avisa e atualiza. Sem loja, sem burocracia.
-
-> Enquanto os outros te transformam no produto, o Turbophone **te devolve o controle**.
-
-## 🔔 Baixar e instalar (Android)
-
-1. **[⬇️ Baixe a última versão aqui](https://github.com/henriquecarmine/updaters/releases/latest)**
-2. Ao abrir o APK, permita **"instalar apps desconhecidos"** (normal fora da Play Store).
-3. Instale, aceite o **Contrato de Uso** e as permissões. Pronto! 🎉
-
-> 🧪 **Versão de testes.** Pras funções de telefone/SMS, precisa de um celular com **SIM**.
-> Achou um bug? Fala com a gente — a gente conserta voando. 🔧
-
-## ℹ️ Sobre este repositório
-
-Aqui ficam **só as versões (APK)** do Turbophone — é o canal de **distribuição** e de **auto-atualização**.
-O **código-fonte é privado**.
+O navegador vai perguntar se você quer mesmo baixar um arquivo desse tipo → **Baixar assim mesmo**.
 
 ---
 
-<div align="center">
-Feito no Brasil 🇧🇷 · <em>gente conectando gente</em> 🧡
-</div>
+## Passo 2 — Deixar o celular instalar
+
+Ao tocar no arquivo baixado, o Android vai dizer que **não pode instalar apps de fontes desconhecidas**.
+Isso é uma trava de fábrica, e ela se abre uma vez só:
+
+1. Toque em **Configurações** no próprio aviso.
+2. Ligue **"Permitir desta fonte"** (ou *"Instalar apps desconhecidos"*).
+3. Volte e toque no arquivo de novo.
+
+---
+
+## Passo 3 — Dizer ao Google que está tudo bem
+
+O **Play Protect** (a verificação da loja) vai avisar que não conhece o aplicativo.
+
+- Toque em **"Mais detalhes"** e depois em **"Instalar mesmo assim"**.
+
+> Ele avisa isso de **qualquer** app que não venha da loja — inclusive os feitos por você mesmo.
+> Não é um alerta sobre o Turbophone; é sobre a origem.
+
+---
+
+## Passo 4 — Só em Xiaomi / Redmi / POCO (HyperOS ou MIUI)
+
+Esses aparelhos têm uma verificação a mais e pedem que você confirme que o app é confiável.
+
+- Se aparecer uma tela de **verificação de segurança**, aguarde ela terminar e toque em **Continuar** /
+  **Instalar mesmo assim**.
+- Se pedir para **desativar temporariamente** a verificação, aceite — dá para religar depois.
+
+---
+
+## Passo 5 — Deixar o Turbophone ser o seu telefone e as suas mensagens
+
+Este é o passo que **mais gente esquece**, e sem ele o app abre vazio: sem suas conversas, sem
+suas chamadas. O Android não entrega isso sozinho — você precisa autorizar:
+
+1. Abra o Turbophone.
+2. Ele vai pedir para ser o **app de telefone padrão** → aceite.
+3. Ele vai pedir para ser o **app de SMS padrão** → aceite.
+4. Aceite também as permissões de **contatos, microfone e notificações**.
+
+Se você pulou algum sem querer, dá para resolver depois em:
+**Configurações do Android ▸ Apps ▸ Apps padrão ▸ App de telefone / App de SMS ▸ Turbophone.**
+
+---
+
+## Passo 6 — Entrar
+
+Entre com a sua **conta Google**. É só isso: não tem senha nova para inventar, nem cadastro.
+
+Depois, em **Ajustes ▸ Meus números ▸ Verificar meu número**, confirme o seu número. Chega um SMS
+com um código e **o próprio app lê e confirma sozinho** — você não digita nada. Isso é o que faz
+quem tem você na agenda te encontrar no Turbophone.
+
+---
+
+## Pronto
+
+A partir daí, falar com quem também tem o Turbophone é **de graça** — mensagem, chamada, vídeo e
+rádio. Com quem não tem, o app usa o seu celular normalmente, e você nem precisa escolher: ele
+decide o melhor caminho sozinho.
+
+### As atualizações
+
+Depois da primeira instalação, **o próprio app avisa** quando há versão nova. Não precisa repetir
+nada disto.
