@@ -5,6 +5,14 @@ faz algumas perguntas pelo caminho, porque ele desconfia de tudo que não vem da
 
 Este guia é para quem nunca fez isso. Vá com calma, na ordem.
 
+> **O app está em evolução rápida:** saem **atualizações com frequência**, mas ele já está
+> **bem avançado e estável para o dia a dia**. Depois de instalar, ele mesmo avisa quando há
+> versão nova — você não precisa repetir nada disto.
+
+> **iPhone (iOS):** por enquanto é **só Android**. O iPhone tem travas que mudam bastante o app,
+> então estamos avaliando a melhor forma de levar pra lá. Quem usa iPhone, segura firme que a
+> gente avisa; quem tem Android, bora testar agora.
+
 ---
 
 ## Passo 1 — Baixar o aplicativo
@@ -72,6 +80,18 @@ Entre com a sua **conta Google**. É só isso: não tem senha nova para inventar
 Depois, em **Ajustes ▸ Meus números ▸ Verificar meu número**, confirme o seu número. Chega um SMS
 com um código e **o próprio app lê e confirma sozinho** — você não digita nada. Isso é o que faz
 quem tem você na agenda te encontrar no Turbophone.
+
+---
+
+## Usando no dia a dia
+
+- **Ligar:** abra o teclado de discagem, digite o número ou toque num contato. Dá para buscar pelo nome.
+- **Mensagens:** em **Conversas**, suas trocas aparecem reunidas por pessoa — leia e responda ali.
+- **Contatos e histórico:** o app usa a **sua própria agenda**, e as chamadas feitas, recebidas e
+  perdidas ficam à mão para retornar com um toque.
+- **Ajustes:** revise permissões e mande sugestões a qualquer momento.
+
+Use com naturalidade, como usaria o telefone normal — é assim que o teste ajuda mais.
 
 ---
 
